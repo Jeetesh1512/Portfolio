@@ -11,7 +11,7 @@ const Header = ({ darkMode, toggleDarkMode }) => {
     setMobileMenuOpen(false)
   }
 
-  const navItems = ['Home', 'About', 'Projects', 'Skills', 'Contact']
+  const navItems = ['Home', 'Projects', 'Skills', 'About', 'Contact']
 
   return (
     <nav className="fixed top-0 w-full z-40 bg-white/95 dark:bg-gray-900/95 backdrop-blur-sm border-b border-gray-200 dark:border-gray-800 transition-colors duration-300">
@@ -21,7 +21,7 @@ const Header = ({ darkMode, toggleDarkMode }) => {
           <div className="text-xl font-bold bg-gradient-to-r from-blue-600 to-purple-600 bg-clip-text text-transparent">
             Jeetesh Abrol
           </div>
-          
+
           {/* Desktop Navigation */}
           <div className="hidden md:flex space-x-8">
             {navItems.map((item) => (
@@ -44,7 +44,7 @@ const Header = ({ darkMode, toggleDarkMode }) => {
             >
               {darkMode ? <Sun className="w-5 h-5" /> : <Moon className="w-5 h-5" />}
             </button>
-            
+
             {/* Mobile menu button */}
             <button
               onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
